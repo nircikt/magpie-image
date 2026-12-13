@@ -1,0 +1,26 @@
+{
+  "name": "magpie-image",
+  "version": "0.1.0",
+  "description": "给所有 agent 的对话框加图像生成能力：文生图 / 图生图 / 查任务 / 列模型，产物落盘到 generated-images。凭据复用本机 magpie 已登录的堆友（ddesign）账号，本插件自己不管登录。",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "lib/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "license": "MIT",
+  "magpie": {
+    "name": "Image",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj48cmVjdCB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHJ4PSI3IiBmaWxsPSIjNmI0NmU4Ii8+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMyIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik02IDI0bDctOSA1IDYgMy00IDUgN3oiIGZpbGw9IiNmZmYiLz48L3N2Zz4="
+  }
+}
